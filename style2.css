@@ -1,0 +1,54 @@
+:root{
+    --roxo:#5b2ca3;
+    --bg:#000;
+    --card:#111827;
+}
+
+*{box-sizing:border-box;}
+
+html,body{
+    margin:0;
+    padding:0;
+    background:var(--bg);
+    color:#fff;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    background:linear-gradient(90deg,#6a0dad,#a35bff);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 16px;
+}
+
+.header-left, .header-right{ width:80px; display:flex; align-items:center; justify-content:center; }
+
+.header-center{ text-align:center; flex:1; }
+
+.logo-box {
+    width:150px;height:120px;background: url("logo.png") no-repeat center;background-size: contain;margin-left: auto;margin-right: auto;display: block;}
+
+.slogan{font-size:19px;color:#ececec;font-family: 'Oswald';}
+
+.titulo{ text-align:center; margin:18px 0; color:#fff; }
+
+.carrinho-area{
+    width:90%;
+    max-width:900px;
+    margin:0 auto 20px auto;
+    padding:18px;
+    background:var(--card);
+    border-radius:10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.7);
+}
+
+.btn-clear{
+    padding:10px 14px;
+    border-radius:8px;
+    border:none;
+    background:#ff4d4f;
+    color:#fff;
+    font-weight:700;
+    cursor:pointer;
+}
